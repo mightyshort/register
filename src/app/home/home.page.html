@@ -1,0 +1,42 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Student Registration</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-item>
+    <ion-label position="stacked">Email</ion-label>
+    <ion-input type="email" [(ngModel)]="email"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-label position="stacked">Date of Birth</ion-label>
+    <ion-datetime
+      presentation="date"
+      [(ngModel)]="dob">
+    </ion-datetime>
+
+  </ion-item>
+
+  <ion-item>
+    <ion-label position="stacked">City</ion-label>
+    <ion-input [(ngModel)]="city"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-label position="stacked">Hobby</ion-label>
+    <ion-input [(ngModel)]="hobby"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-label>Gender</ion-label>
+    <ion-select [(ngModel)]="gender">
+      <ion-select-option value="Male">Male</ion-select-option>
+      <ion-select-option value="Female">Female</ion-select-option>
+      <ion-select-option value="Other">Other</ion-select-option>
+    </ion-select>
+  </ion-item>
+
+  <ion-button expand="block" (click)="register()">Register</ion-button>
+</ion-content>
